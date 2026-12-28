@@ -1,0 +1,10 @@
+# Guarda os textos com fim de linha LF no repositório.
+# Evita diferenças falsas entre Windows (CRLF) e Ubuntu (LF).
+* text=auto
+
+*.mwb binary
+*.png binary
+*.pdf binary
+
+*.sql linguist-detectable
+*.mf -linguist-detectable

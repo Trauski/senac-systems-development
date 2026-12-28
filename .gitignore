@@ -1,0 +1,29 @@
+# --- NetBeans / Java: arquivos gerados (o NetBeans recria sozinho) ---
+build/
+dist/
+nbproject/private/
+*.class
+
+# --- MySQL Workbench: backup automático ---
+*.mwb.bak
+
+# --- Senhas e configurações locais (UC10 em diante) ---
+# Regra: senha nunca entra no Git. Um arquivo .example, sem a senha real, pode entrar.
+db.properties
+.env
+
+# --- Dados gerados pelos programas ---
+medicoes.csv
+
+# --- Material do SENAC e arquivos grandes: ficam fora do repositório ---
+*.pdf
+!uc08-ux-ui/*.pdf
+*.docx
+*.pptx
+*.zip
+*.mp4
+
+# --- Sistema operacional ---
+Thumbs.db
+desktop.ini
+.DS_Store

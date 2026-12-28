@@ -5,6 +5,5 @@
 *.mwb binary
 *.png binary
 *.pdf binary
-
 *.sql linguist-detectable
 *.mf -linguist-detectable
